@@ -1,0 +1,12 @@
+print("1 - Qual é o seu nome?")
+print("2 - Em que cidade você nasceu? ")
+print("3 - Qual seu animal preferido? ")
+print("--------------------------")
+nome = input("1 - Qual é o seu nome? ")
+print("--------------------------")
+cidade = input("2 - Em que cidade você nasceu? ")
+print("--------------------------")
+animal = input("3 - Qual seu animal preferido? ")
+print("--------------------------")
+print(f"Você será conhecido como {nome} nascido da Vila Oculta de {cidade}, invocador {animal}."),
+print("--------------------------")

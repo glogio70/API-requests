@@ -1,0 +1,9 @@
+REST (Representational State transfer) é uma estrutura de comunicações de API. É uma arquetera de sotware que define como uma API REST funciona. Essa estrutura foi criada para gerenciar a comunicação de redes complexas (internet).
+
+Além disso, REST utiliza como método de comunicação o HTTP, que contempla os 5 métodos de requisiçõa principais:
+- GET (para vizualizar o objeto)
+- PUT (para atualizar completamente o objeto)
+- POST (para inserir o objeto)
+- PATCH (paa atualizar rm partes o objeto)
+- DELETE (para remover o objeto)
+

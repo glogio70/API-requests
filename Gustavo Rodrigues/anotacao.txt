@@ -1,0 +1,6 @@
+skill for all
+cisco - Python Essencials 1 and 2.
+
+NSE 4
+NS1, 2, 3
+DESEC
